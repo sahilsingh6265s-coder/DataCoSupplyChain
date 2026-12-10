@@ -7,6 +7,10 @@
 
 An end-to-end **DataCo Smart Supply Chain** analytics project using Python, SQL, and visual storytelling. The workflow turns raw order-level data into decision-ready insights about sales, delivery performance, product demand, customer behavior, and operational risk.
 
+## Product analytics dashboard
+
+The [Customer Experience & Product Analytics extension](product_analytics/README.md) adds order-level service reliability, repeat-purchase cohorts, interactive RICE prioritisation, an assumption-based impact simulator and a proposed A/B test. [Download the standalone HTML dashboard](product_analytics/dashboard.html) and open it in your browser. Historical findings are based on DataCo, not Park+; proposed impact is not measured. The raw dataset is not distributed with this extension.
+
 <details open>
 <summary><strong>Interactive project tour</strong></summary>
 
