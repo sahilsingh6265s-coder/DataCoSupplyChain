@@ -1,0 +1,84 @@
+{
+  "lines": 180519,
+  "orders": 65752,
+  "customers": 20652,
+  "eligible": 62897,
+  "late": 36048,
+  "rate": 0.5731274941571141,
+  "start": "2015-01-01 00:00:00",
+  "end": "2018-01-31 23:38:00",
+  "modes": [
+    {
+      "mode": "First Class",
+      "orders": 9602,
+      "late": 9602,
+      "rate": 1,
+      "mean_delay": 1
+    },
+    {
+      "mode": "Second Class",
+      "orders": 12256,
+      "late": 9803,
+      "rate": 0.799853133159269,
+      "mean_delay": 2.0029373368146213
+    },
+    {
+      "mode": "Same Day",
+      "orders": 3407,
+      "late": 1648,
+      "rate": 0.48371000880540066,
+      "mean_delay": 0.48371000880540066
+    },
+    {
+      "mode": "Standard Class",
+      "orders": 37632,
+      "late": 14995,
+      "rate": 0.3984640731292517,
+      "mean_delay": -0.005447491496598639
+    }
+  ],
+  "retention": [
+    {
+      "days": 30,
+      "cohort": "Not late",
+      "customers": 7756,
+      "repeat": 636,
+      "rate": 0.08200103145951522
+    },
+    {
+      "days": 30,
+      "cohort": "Late",
+      "customers": 10295,
+      "repeat": 862,
+      "rate": 0.08372996600291403
+    },
+    {
+      "days": 60,
+      "cohort": "Not late",
+      "customers": 6937,
+      "repeat": 1221,
+      "rate": 0.17601268559896208
+    },
+    {
+      "days": 60,
+      "cohort": "Late",
+      "customers": 9171,
+      "repeat": 1662,
+      "rate": 0.18122342165521754
+    },
+    {
+      "days": 90,
+      "cohort": "Not late",
+      "customers": 6110,
+      "repeat": 1729,
+      "rate": 0.28297872340425534
+    },
+    {
+      "days": 90,
+      "cohort": "Late",
+      "customers": 8020,
+      "repeat": 2302,
+      "rate": 0.28703241895261844
+    }
+  ]
+}
